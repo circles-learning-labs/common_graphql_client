@@ -41,15 +41,15 @@ defmodule CommonGraphqlClient.MixProject do
   defp deps do
     [
       {:absinthe_websocket, "~> 0.2.2", optional: true},
-      {:credo, "~> 1.1.0", only: [:dev, :test], runtime: false},
-      {:dialyxir, "~> 1.0.0-rc.7", only: [:dev, :test], runtime: false},
+      {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
+      {:dialyxir, "~> 1.4", only: [:dev, :test], runtime: false},
       {:ecto, "~> 2.2 or ~> 3.0", optional: true},
       {:ecto_sql, "~> 3.0", optional: true},
       {:ex_doc, ">= 0.0.0", only: :dev, runtime: false},
       {:excoveralls, "~> 0.10", only: [:test]},
       {:httpoison, "~> 1.1", optional: true},
       {:jason, ">= 1.0.0"},
-      {:tesla, "~> 1.4.0", optional: true},
+      {:tesla, "~> 1.21", optional: true},
     ]
   end
 
