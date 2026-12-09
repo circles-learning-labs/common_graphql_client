@@ -9,7 +9,6 @@ defmodule CommonGraphQLClient.Caller.Nil do
   end
 
   @spec subscribe(any, atom(), fun(), String.t()) :: no_return()
-  @spec subscribe(any, atom(), fun(), String.t(), keyword()) :: no_return()
   @impl CommonGraphQLClient.CallerBehaviour
   def subscribe(_client, _subscription_name, _callback, _query, _variables \\ []) do
     raise "Not Implemented"
