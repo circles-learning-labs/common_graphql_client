@@ -18,17 +18,23 @@ defmodule CommonGraphqlClient.MixProject do
       description: "Elixir GraphQL Client with HTTP and WebSocket Support",
       docs: docs(),
       elixir: "~> 1.6",
-      preferred_cli_env: [
+      dialyzer: [plt_add_apps: [:mix]],
+      package: package(),
+      start_permanent: Mix.env() == :prod,
+      test_coverage: [tool: ExCoveralls],
+      version: @version
+    ]
+  end
+
+  def cli do
+    [
+      preferred_envs: [
         analysis: :test,
         coveralls: :test,
         "coveralls.detail": :test,
         "coveralls.post": :test,
         "coveralls.html": :test
-      ],
-      package: package(),
-      start_permanent: Mix.env() == :prod,
-      test_coverage: [tool: ExCoveralls],
-      version: @version
+      ]
     ]
   end
 

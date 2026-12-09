@@ -184,6 +184,7 @@ defmodule Mix.Tasks.Graphql.ValidateQuery do
     mix_raise()
   end
 
+  @spec mix_raise() :: no_return()
   def mix_raise do
     Mix.raise("""
     Bad options or arguments. Refer to help page

@@ -39,6 +39,7 @@ if Code.ensure_loaded?(HTTPoison) do
       end
     end
 
+    @spec subscribe(any, atom(), fun(), String.t()) :: no_return()
     @impl CommonGraphQLClient.CallerBehaviour
     def subscribe(_client, _subscription_name, _callback, _query, _variables \\ []) do
       raise "Not Implemented"

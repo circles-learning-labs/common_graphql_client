@@ -12,5 +12,5 @@ defmodule CommonGraphQLClient.CallerBehaviour do
               query :: String.t(),
               variables :: keyword()
             ) :: any
-  @callback supervisor(client :: any, opts :: Keyword.t()) :: {atom(), any} | no_return()
+  @callback supervisor(client :: any, opts :: Keyword.t()) :: {atom(), any} | nil
 end
