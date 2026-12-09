@@ -77,7 +77,7 @@ defmodule CommonGraphqlClient.StaticValidator do
       ...> )
       ** (RuntimeError) Not Implemented
   """
-  @spec validate(String.t(), Map.t()) :: :ok | {:error, term()}
+  @spec validate(String.t(), map()) :: :ok | {:error, term()}
   def validate(query_string, opts \\ %{})
 
   def validate(query_string, opts) do

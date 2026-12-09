@@ -8,6 +8,6 @@ defmodule CommonGraphqlClient.StaticValidator.ValidationStrategy do
   """
   @callback validate(
               query_string :: String.t(),
-              opts :: Map.t()
+              opts :: map()
             ) :: :ok | {:error, term()}
 end
